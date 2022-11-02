@@ -9,8 +9,3 @@ Welcome to the Camposer Wiki!
 - Video
 - Image analyzer
 - Implementation Mode 
-
-### Samples
-
-[Camposer Sample](https://github.com/DevLucasYuji/Camposer/tree/main/sample)
-
