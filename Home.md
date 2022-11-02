@@ -2,7 +2,7 @@ Welcome to the Camposer wiki!
 
 ## How to use (Configuration)
 
-- Cam selector (Lens facing)
+- [Cam selector (Lens facing)](https://github.com/DevLucasYuji/Camposer/wiki/Cam-Selector-(Lens-Facing))
 - Flash & Torch
 - Zoom
 - Focusing
