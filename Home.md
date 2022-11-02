@@ -1,6 +1,6 @@
 Welcome to the Camposer wiki!
 
-### How to use (Configuration)
+## How to use (Configuration)
 
 - Cam selector (Lens facing)
 - Flash & Torch
