@@ -18,10 +18,10 @@ fun Camera() {
 
 ## Why use rememberCamSelector?
 
-The `rememberCamSelector` restore on configuration changed, using `rememberSaveable` internally. If you **DON'T** want that restore on configuration changed, you can use with `remember` like the example below:
+The `rememberCamSelector` restore on configuration changed, using `rememberSaveable` internally. If you **DON'T** want that restore on configuration changed, you can use `remember` like the example below:
 
 ```Kotlin
-// WITHOUT RESTORE ON CONFIGURATION CHANGED
+// WITHOUT RESTORING ON CONFIGURATION CHANGED
 val camSelector by remember { mutableStateOf(CamSelector.Back) }
 ```
 
@@ -37,7 +37,8 @@ Button(onClick = {
 
 ### **On** Switch camera
 
-If you want callbacks when switch cameras, check it out on `onSwitchToFront(Bitmap)`, `onSwitchToBack(Bitmap)`, and `onPreviewStreamChanged`
+If you want callbacks when switching cameras, check it out on `onSwitchToFront(Bitmap)`, `onSwitchToBack(Bitmap)`, and `onPreviewStreamChanged`
 
-- **onSwitchToFront(Bitmap) and onSwitchToBack(Bitmap)** are composable callbacks that are triggered when the camera preview is switched and there's one latest bitmap frame from the camera as a parameter
+- **onSwitchToFront(Bitmap)**: composable callback triggered when the camera preview is switched to the front camera, it contains the latest bitmap frame from the camera as a parameter.
+- **onSwitchToBack(Bitmap)**: is a composable callback triggered when the camera preview is switched to the back camera, it contains the latest bitmap frame from the camera as a parameter.
 - onPreviewStreamChanged is a generic callback that's triggered when the camera is switched.
