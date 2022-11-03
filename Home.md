@@ -10,4 +10,4 @@ Welcome to the Camposer wiki!
 - Record video
 - Image analyzer
 - [Implementation mode](https://github.com/DevLucasYuji/Camposer/wiki/Implementation-Mode)
-- Scale type
+- [Scale type](https://github.com/DevLucasYuji/Camposer/wiki/Scale-type)
