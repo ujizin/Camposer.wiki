@@ -1,4 +1,4 @@
-# Cam Selector
+# Introduction
 
 There are 2 selectors, `CamSelector.Back` and `CamSelector.Front`
 
