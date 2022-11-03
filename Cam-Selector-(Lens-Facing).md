@@ -41,4 +41,4 @@ If you want callbacks when switching cameras, check it out on `onSwitchToFront(B
 
 - **onSwitchToFront(Bitmap)**: composable callback triggered when the camera preview is switched to the front camera, it contains the latest bitmap frame from the camera as a parameter.
 - **onSwitchToBack(Bitmap)**: is a composable callback triggered when the camera preview is switched to the back camera, it contains the latest bitmap frame from the camera as a parameter.
-- onPreviewStreamChanged is a generic callback that's triggered when the camera is switched.
+- **onPreviewStreamChanged**: is a generic callback that's triggered when the camera is switched.
