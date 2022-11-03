@@ -9,5 +9,5 @@ Welcome to the Camposer wiki!
 - Take picture
 - Record video
 - Image analyzer
-- Implementation mode 
+- [Implementation mode](https://github.com/DevLucasYuji/Camposer/wiki/Implementation-Mode)
 - Scale type
