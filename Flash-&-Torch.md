@@ -59,7 +59,7 @@ The `CameraState.rememberTorch` restore on configuration changed, and disable by
 
 ## HasFlashUnit
 
-If you want to check if there's flash in the camera, use `CameraState.hasFlashUnit`, and it also can be state
+If you want to check if there's flash in the currently camera selector, use `CameraState.hasFlashUnit`, and it also can be state
 
 ```Kotlin
 val cameraState = rememberCameraState()
