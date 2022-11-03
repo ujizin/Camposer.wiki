@@ -6,6 +6,8 @@ Welcome to the Camposer wiki!
 - [Flash & Torch](https://github.com/DevLucasYuji/Camposer/wiki/Flash-&-Torch)
 - [Zoom](https://github.com/DevLucasYuji/Camposer/wiki/Zoom)
 - [Focus](https://github.com/DevLucasYuji/Camposer/wiki/Focus)
-- Video
+- Take picture
+- Record video
 - Image analyzer
-- Implementation Mode 
+- Implementation mode 
+- Scale type
