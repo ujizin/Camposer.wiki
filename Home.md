@@ -4,7 +4,7 @@ Welcome to the Camposer wiki!
 
 - [Cam selector (Lens facing)](https://github.com/DevLucasYuji/Camposer/wiki/Cam-Selector-(Lens-Facing))
 - [Flash & Torch](https://github.com/DevLucasYuji/Camposer/wiki/Flash-&-Torch)
-- Zoom
+- [Zoom](https://github.com/DevLucasYuji/Camposer/wiki/Zoom)
 - Focusing
 - Video
 - Image analyzer
