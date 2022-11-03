@@ -37,7 +37,7 @@ Button(onClick = {
 
 ### **On** Switch camera
 
-If you want callbacks when switch cameras, check it out on `onSwitchToFront`, `onSwitchToBack` and `onPreviewStreamChanged`
+If you want callbacks when switch cameras, check it out on `onSwitchToFront(Bitmap)`, `onSwitchToBack(Bitmap)`, and `onPreviewStreamChanged`
 
-- **onSwitchToFront and onSwitchToBack** are composable callbacks to use when the camera preview is idle, there's one latest bitmap frame from the camera as a parameter
+- **onSwitchToFront and onSwitchToBack** are composable callbacks that are triggered when the camera preview is switched and there's one latest bitmap frame from the camera as a parameter
 - onPreviewStreamChanged is a generic callback that's triggered when the camera is switched.
