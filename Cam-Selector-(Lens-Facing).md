@@ -1,3 +1,5 @@
+# Cam Selector
+
 There are 2 selectors, `CamSelector.Back` and `CamSelector.Front`
 
 You can use and switch cameras like any state from compose, here is an example:
