@@ -27,7 +27,7 @@ If you need to use `FlashMode.Auto`, you'll need to implement by yourself but th
 
 ### Why use CameraState.rememberFlashMode?
 
-The `CameraState.rememberFlashMode` restore on configuration changed, and disable by itself when there's no flash in the camera
+The `CameraState.rememberFlashMode` restore on configuration changed, and disable by itself when there's no flash in the [CamSelector](https://github.com/DevLucasYuji/Camposer/wiki/Cam-Selector-(Lens-Facing))
 
 ## Torch
 
@@ -55,11 +55,11 @@ CameraPreview(
 
 ### Why use CameraState.rememberTorch?
 
-The `CameraState.rememberTorch` restore on configuration changed, and disable by itself when there's no flash in the camera
+The `CameraState.rememberTorch` restore on configuration changed, and disable by itself when there's no flash in the [CamSelector](https://github.com/DevLucasYuji/Camposer/wiki/Cam-Selector-(Lens-Facing))
 
 ## HasFlashUnit
 
-If you want to check if there's flash in the currently camera selector, use `CameraState.hasFlashUnit`, and it also can be state
+If you want to check if there's flash in the currently [CamSelector](https://github.com/DevLucasYuji/Camposer/wiki/Cam-Selector-(Lens-Facing)), use `CameraState.hasFlashUnit`, and it also can be a composable state:
 
 ```Kotlin
 val cameraState = rememberCameraState()
