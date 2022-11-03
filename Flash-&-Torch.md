@@ -1,4 +1,4 @@
-## Flash & Torch (Introduction)
+## Introduction
 
 Using Flash or Torch is a little bit different from other configurations, it needs to use CameraState's remembers to work well, without bugs or even crashes.
 
