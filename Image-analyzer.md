@@ -4,9 +4,9 @@ To initialize imageAnalyzer, add `CameraState` to use a image analyzer remember:
 ```Kotlin
 val cameraState = rememberCameraState()
 val imageAnalyzer = cameraState.rememberImageAnalyzer(
-  imageAnalysisBackpressureStrategy = ImageAnalysisBackpressureStrategy.BlockProducer, // default is ImageAnalysisBackpressureStrategy.KeepOnlyLatest
-  imageAnalysisTargetSize = ImageAnalysisTargetSize(AspectoRatio.RATIO_16_9), // default from cameraX's library
-  imageAnalysisImageQueueDepth = 4, // default is 6, from cameraX's library,
+  imageAnalysisBackpressureStrategy = ImageAnalysisBackpressureStrategy.BlockProducer, // optioanl, default is ImageAnalysisBackpressureStrategy.KeepOnlyLatest
+  imageAnalysisTargetSize = ImageAnalysisTargetSize(AspectoRatio.RATIO_16_9), // optional, default it's from cameraX's library
+  imageAnalysisImageQueueDepth = 4, // optional, default is 6, from cameraX's library,
   analyze = { imageProxy -> /* code... */ } // image analyze callback
 )
 
