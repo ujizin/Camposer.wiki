@@ -8,6 +8,6 @@ Welcome to the Camposer wiki!
 - [Focus](https://github.com/DevLucasYuji/Camposer/wiki/Focus)
 - Take picture
 - Record video
-- Image analyzer
+- [Image analyzer](https://github.com/DevLucasYuji/Camposer/wiki/Image-analyzer)
 - [Implementation mode](https://github.com/DevLucasYuji/Camposer/wiki/Implementation-Mode)
 - [Scale type](https://github.com/DevLucasYuji/Camposer/wiki/Scale-type)
