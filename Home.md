@@ -7,7 +7,7 @@ Welcome to the Camposer wiki!
 - [Zoom](https://github.com/DevLucasYuji/Camposer/wiki/Zoom)
 - [Focus](https://github.com/DevLucasYuji/Camposer/wiki/Focus)
 - [Taking picture](https://github.com/DevLucasYuji/Camposer/wiki/Taking-Picture)
-- Record video
+- [Recording video](https://github.com/DevLucasYuji/Camposer/wiki/Recording-video)
 - [Image analyzer](https://github.com/DevLucasYuji/Camposer/wiki/Image-analyzer)
 - [Implementation mode](https://github.com/DevLucasYuji/Camposer/wiki/Implementation-Mode)
 - [Scale type](https://github.com/DevLucasYuji/Camposer/wiki/Scale-type)
