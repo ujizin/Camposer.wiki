@@ -1,4 +1,17 @@
 # Image Analyzer
+
+## Requirements
+
+To use image analyzer, your hardware must be level 3, you can check using this:
+
+```Kotlin
+val cameraState = rememberCameraState()
+
+// returns if image analysis is supported or not
+cameraState.isImageAnalysisSupported 
+```
+
+## How to use
 To initialize imageAnalyzer, add `CameraState` to use a image analyzer remember:
 
 ```Kotlin
