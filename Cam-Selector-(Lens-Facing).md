@@ -1,3 +1,7 @@
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+
 ## CamSelector
 
 There are 2 selectors, `CamSelector.Back` and `CamSelector.Front`
