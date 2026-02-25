@@ -1,5 +1,9 @@
 # Recording Video
 
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+
 there's a little bit of difference between recording video and taking pictures with Camposer, but the methods to save are very similar with CameraState:
 
 - ContentValues + MediaStore
