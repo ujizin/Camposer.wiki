@@ -1,4 +1,8 @@
-## Zoom
+# Zoom
+
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
 
 To initialize zoom as a state, just use the code like the example below:
 
