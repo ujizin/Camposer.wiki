@@ -1,6 +1,6 @@
 ## ⚠️ WARNING
 
-This documentation applies to versions below 1.0.0. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
 
 ---
 
