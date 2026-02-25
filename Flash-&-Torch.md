@@ -1,3 +1,7 @@
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+
 ## Introduction
 
 Using Flash or Torch is a little bit different from other configurations, it needs to use CameraState's remembers to work well, without bugs or even crashes.
