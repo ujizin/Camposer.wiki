@@ -1,3 +1,7 @@
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+
 ## Focus
 
 In Camposer, focus on tap it's already added as default, but if you want to disable, follow the below example:
