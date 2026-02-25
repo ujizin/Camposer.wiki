@@ -1,5 +1,9 @@
 # Taking picture
 
+## ⚠️ WARNING
+
+This documentation applies to versions below 1.0.0 and is DEPRECATED. If you're using version 1.0.0 or later, please refer to the updated [documentation](https://ujizin.github.io/Camposer).
+
 it's very simple to take pictures with Camposer, there are some methods to save with CameraState:
 
 - ContentValues + MediaStore
